@@ -1,0 +1,87 @@
+/* General Styling */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: black;
+    color: white;
+    width: 100%;
+    max-width: 1000px;
+}
+
+/* Header */
+header {
+    background-color: brown;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+img{
+    max-width: 100%;
+    height: auto;
+}
+/* Navigation */
+nav {
+    background-color: grey;
+    padding: 15px;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav ul li a:hover {
+    color: brown;
+}
+
+@media(max-width: 768px){
+    nav{
+        display: flex;
+        flex-direction: column;
+    }
+}
+
+/* Main Content */
+section {
+    padding: 30px;
+    text-align: center;
+}
+
+h2 {
+    color: brown;
+}
+
+/* Button */
+button {
+    background-color: brown;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background-color: #8b4513;
+}
+
+/* Footer */
+footer {
+    background-color: brown;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+}

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+   <html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+content="width=device-width,
+initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+     <title>MOSES FRESH BITES</title>
+</head>
+    <body>
+         <header>
+            <h1>MOSES FRESH BITES</h1>
+            <p>Fresh, Delicious, and Affordable
+                snacks</p>
+         </header>
+
+         <section>
+            <h2>Welcome to MOSES FRESH BITES</h2>
+
+            <p>
+                Welcome to MOSES FRESH BITES, your trusted
+                source for fresh, delicious, and high quality
+                snacks. We offer a wide selection of tasty 
+                treats, including peanuts, cashews, popcorn,
+                chips and other favourite snacks prepared with care.
+            </p>
+
+            <p>
+                Our goals is to provide customers with affordable,
+                flavorful, and satisfying products that are perfect
+                for any occasion. Whether You need a quick snack for school
+                work, travel, or relaxation
+
+            </p>
+         </section>
+         <img src="snacks.jpg" alt="My photo"> <img src="snack.jpg"
+         alt="my photo"> <img src="pumpkin.jpg" alt="my photo">
+             <button>Order now</button>
+
+             <section>
+                <h2>OUR PRODUCTS</h2>
+                  <ul>
+                    <li>Groundnuts</li>
+                    <li>Popcorn</li>
+                    <li>Roasted Pumpkin Seeds</li>
+                        
+                  </ul>
+             </section>
+
+             <section id="contact">
+                <h3>CONTACT US</h3>
+
+                <P>Phone No: +255 760 622 254</P>
+                <a
+            href="https://wa.me/+255 760 622 254?text=Hello
+            %20Moses%20Fresh%20Bites,%20I%20want%20to%20place%20an
+            %20order." target="_blank">
+                <button>Order now</button>
+                  whatsApp 
+                </a>
+
+                <br><br>
+
+                <a
+                href="mailto:mossesjohn874@gmail.com">
+                   <button>Order now</button>
+                   Email Us
+            </a>
+
+            <br><br>
+
+                <a
+                href="https://www.instagram.com/freaky_moe1/"
+                 target="_blank">
+                 <button>Order now</button>
+                instagram
+            </a>
+             </section>
+
+             <footer>
+                <P>Thank you for choosing MOSES FRESH
+                    BITES
+                </P>
+             </footer>
+
+    </body>
+   </html>
+   
